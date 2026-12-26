@@ -1,23 +1,33 @@
-# 你好，我是 M1Chen90517
+![M1Chen90517 · 电子工程作品集，右侧为字符 ! 的 UART 波形](portfolio.svg)
 
-我在学习嵌入式开发、数字电路和 PCB 设计，喜欢把调试时反复遇到的问题做成小工具。
+我在学习嵌入式开发、FPGA 和 PCB 设计。调试时遇到值得追究的问题，我喜欢把它做成一个可以复现的小实验。
 
-## 正在做的项目
+**第一次来？** 试试 [UART Scope 离线版](https://github.com/M1Chen90517/UART-Scope/archive/refs/heads/main.zip)。解压后打开 `index.html`，选中第 6 个事件。数据位明明拼出了 `0x21`，为什么接收端却漏掉了感叹号？对照页首波形，看看最后一个停止位。
 
-**[JLCEDA-Tools · M1 设计审查](https://github.com/M1Chen90517/JLCEDA-Tools)**
+## 代表作品
 
-把原理图和 PCB 的位号、引脚、网络逐项比对，再结合嘉立创 EDA 的原生 DRC 找出需要复核的地方。支持本地检查和可选的 Codex 复核。
+| [M1 设计审查 ↗](https://github.com/M1Chen90517/JLCEDA-Tools) | [四口 USB 2.0 集线器 ↗](https://github.com/M1Chen90517/USB-Hub-4Port) |
+| :--- | :--- |
+| [![嘉立创 EDA 双电阻测试板](https://raw.githubusercontent.com/M1Chen90517/JLCEDA-Tools/main/board.jpg)](https://github.com/M1Chen90517/JLCEDA-Tools#实机演示) | [![集线器正面三维预览](https://raw.githubusercontent.com/M1Chen90517/USB-Hub-4Port/main/front.png)](https://github.com/M1Chen90517/USB-Hub-4Port) |
+| 原理图改了，PCB 跟上了吗？在嘉立创 EDA 内比对网表，结合 DRC 定位差异，也可交给 Codex 复核。 | 沿 μPD720114 追踪四对下行数据线。附原理图、双面布线和物料清单，当前处于设计阶段。 |
+| [实机演示](https://github.com/M1Chen90517/JLCEDA-Tools#实机演示) · [下载 v0.4.0](https://github.com/M1Chen90517/JLCEDA-Tools/releases/tag/v0.4.0) | [查看可编辑工程](https://github.com/M1Chen90517/USB-Hub-4Port/blob/main/USB-Hub.epro2) |
 
-[查看实机演示](https://github.com/M1Chen90517/JLCEDA-Tools#实机演示) · [下载 v0.4.0](https://github.com/M1Chen90517/JLCEDA-Tools/releases/tag/v0.4.0)
+| 项目 | 可以动手验证的问题 | 技术 |
+| --- | --- | --- |
+| [UART Scope](https://github.com/M1Chen90517/UART-Scope) | 停止位出错时，接收器如何处理这一帧？[看波形](https://github.com/M1Chen90517/UART-Scope/blob/main/docs/preview.png) · [验证记录](https://github.com/M1Chen90517/UART-Scope/blob/main/docs/verification.md) | Verilog · ModelSim |
+| [六位数字钟](https://github.com/M1Chen90517/FPGA-Digital-Clock) | 从 23:59:59 到午夜，计数器和数码管扫描各做了什么？ | Cyclone IV E · Quartus |
+| [8051 频率计](https://github.com/M1Chen90517/MCU-Frequency-Counter) | 把输入从 65,535 Hz 调到 65,536 Hz，如何避免读数归零？ | Keil C51 · 定时器 |
+| [数字芯片测试台](https://github.com/M1Chen90517/Digital-IC-Test-Lab) | 翻转 74HC138 的一个输出位，能否定位到具体向量和引脚？ | 真值表 · CSV |
 
-**[UART Scope · 串口波形分析与 FPGA 接收器](https://github.com/M1Chen90517/UART-Scope)**
+## 全部项目
 
-为什么发了 `UART!OK`，却只收到了 `UARTOK`？在浏览器里逐位查看 ModelSim 生成的波形，找出出错的停止位，再用 Verilog 接收器核对解码结果。也可以导入自己的 CSV 采样。
+| 方向 | 项目 |
+| :--- | :--- |
+| EDA 与 PCB | [M1 设计审查](https://github.com/M1Chen90517/JLCEDA-Tools) · [USB 集线器](https://github.com/M1Chen90517/USB-Hub-4Port) · [电子沙漏](https://github.com/M1Chen90517/Electronic-Hourglass) · [插卡音响](https://github.com/M1Chen90517/Audio-Player-PCB) |
+| FPGA 与数字逻辑 | [UART Scope](https://github.com/M1Chen90517/UART-Scope) · [数字钟](https://github.com/M1Chen90517/FPGA-Digital-Clock) · [Verilog 六个实验](https://github.com/M1Chen90517/Verilog-Mini-Labs) · [四路锁存器](https://github.com/M1Chen90517/LS279-Lab) · [数字逻辑](https://github.com/M1Chen90517/Digital-Logic-Labs) · [芯片测试台](https://github.com/M1Chen90517/Digital-IC-Test-Lab) |
+| 单片机与控制 | [按键与流水灯](https://github.com/M1Chen90517/MCU-Basics) · [多路抢答器](https://github.com/M1Chen90517/MCU-Quiz-Buzzer) · [报警锁存](https://github.com/M1Chen90517/MCU-Alarm) · [频率计](https://github.com/M1Chen90517/MCU-Frequency-Counter) · [交通灯时序](https://github.com/M1Chen90517/Traffic-Light-Lab) |
+| 模拟电路与信号 | [ADC0804](https://github.com/M1Chen90517/ADC0804-Lab) · [运放与滤波器](https://github.com/M1Chen90517/OpAmp-Lab) · [话筒前端](https://github.com/M1Chen90517/Audio-Front-End) · [桥接功放](https://github.com/M1Chen90517/Audio-Amplifier-PCB) |
 
-[查看波形截图](https://github.com/M1Chen90517/UART-Scope/blob/main/docs/preview.png) · [下载离线版](https://github.com/M1Chen90517/UART-Scope/archive/refs/heads/main.zip) · [查看验证记录](https://github.com/M1Chen90517/UART-Scope/blob/main/docs/verification.md)
+## 学习与复现
 
-## 学习方向
-
-- **STM32** · 用 C 语言练习外设驱动和板级调试。
-- **FPGA** · 用 Verilog 描述数字电路，通过仿真波形验证逻辑。
-- **嘉立创 EDA** · 从原理图到 PCB 布线，探索 AI 辅助设计检查。
+我也在用 STM32 练习外设驱动和板级调试。具体测试条件与待复核项见各项目 README。
