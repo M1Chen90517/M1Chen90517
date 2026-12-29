@@ -19,12 +19,26 @@
 | [8051 频率计](https://github.com/M1Chen90517/MCU-Frequency-Counter) | 把输入从 65,535 Hz 调到 65,536 Hz，如何避免读数归零？ | Keil C51 · 定时器 |
 | [数字芯片测试台](https://github.com/M1Chen90517/Digital-IC-Test-Lab) | 翻转 74HC138 的一个输出位，能否定位到具体向量和引脚？ | 真值表 · CSV |
 
+## 课间小实验
+
+点项目名进入仓库，下载 ZIP 并解压，用浏览器打开右侧文件。
+
+| 试一试 | 打开文件 |
+| :--- | :--- |
+| [七段数码管](https://github.com/M1Chen90517/Segment-Studio) · 数字 3 为什么写成 0x4F？ | `index.html` |
+| [51 定时器](https://github.com/M1Chen90517/Timer51-Lab) · 单步走完 20 次中断，观察 9 变成 8 | `index.html` |
+| [晶面与晶向](https://github.com/M1Chen90517/Crystal-Sketch) · 把 (110) 和 [110] 画在同一个晶胞里 | `index.html` |
+| [74LS279](https://github.com/M1Chen90517/LS279-Lab) · 两次松手后，灯为什么一亮一灭？ | `intro.html` |
+| [RC 充放电](https://github.com/M1Chen90517/OpAmp-Lab) · 把电容换大十倍，观察时间常数和截止频率 | `rc.html` |
+| [五键消抖](https://github.com/M1Chen90517/MCU-Basics) · 改变一次采样，找出模式切换的时刻 | `debounce.html` |
+
 ## 全部项目
 
 | 方向 | 项目 |
 | :--- | :--- |
 | EDA 与 PCB | [M1 设计审查](https://github.com/M1Chen90517/JLCEDA-Tools) · [USB 集线器](https://github.com/M1Chen90517/USB-Hub-4Port) · [电子沙漏](https://github.com/M1Chen90517/Electronic-Hourglass) · [插卡音响](https://github.com/M1Chen90517/Audio-Player-PCB) |
 | FPGA 与数字逻辑 | [UART Scope](https://github.com/M1Chen90517/UART-Scope) · [数字钟](https://github.com/M1Chen90517/FPGA-Digital-Clock) · [Verilog 六个实验](https://github.com/M1Chen90517/Verilog-Mini-Labs) · [四路锁存器](https://github.com/M1Chen90517/LS279-Lab) · [数字逻辑](https://github.com/M1Chen90517/Digital-Logic-Labs) · [芯片测试台](https://github.com/M1Chen90517/Digital-IC-Test-Lab) |
+| 器件与基础实验 | [晶面与晶向](https://github.com/M1Chen90517/Crystal-Sketch) · [数码管段码](https://github.com/M1Chen90517/Segment-Studio) · [51 定时器](https://github.com/M1Chen90517/Timer51-Lab) |
 | 单片机与控制 | [按键与流水灯](https://github.com/M1Chen90517/MCU-Basics) · [多路抢答器](https://github.com/M1Chen90517/MCU-Quiz-Buzzer) · [报警锁存](https://github.com/M1Chen90517/MCU-Alarm) · [频率计](https://github.com/M1Chen90517/MCU-Frequency-Counter) · [交通灯时序](https://github.com/M1Chen90517/Traffic-Light-Lab) |
 | 模拟电路与信号 | [ADC0804](https://github.com/M1Chen90517/ADC0804-Lab) · [运放与滤波器](https://github.com/M1Chen90517/OpAmp-Lab) · [话筒前端](https://github.com/M1Chen90517/Audio-Front-End) · [桥接功放](https://github.com/M1Chen90517/Audio-Amplifier-PCB) |
 
