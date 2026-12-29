@@ -31,6 +31,9 @@
 | [74LS279](https://github.com/M1Chen90517/LS279-Lab) · 两次松手后，灯为什么一亮一灭？ | `intro.html` |
 | [RC 充放电](https://github.com/M1Chen90517/OpAmp-Lab) · 把电容换大十倍，观察时间常数和截止频率 | `rc.html` |
 | [五键消抖](https://github.com/M1Chen90517/MCU-Basics) · 改变一次采样，找出模式切换的时刻 | `debounce.html` |
+| [三变量卡诺图](https://github.com/M1Chen90517/Digital-Logic-Labs) · 哪些格子可以跨边界合并？ | `kmap.html` |
+| [ADC0804 误差](https://github.com/M1Chen90517/ADC0804-Lab) · 读高五位后还能还原原电压吗？ | `error.html` |
+| [ICC 电流判定](https://github.com/M1Chen90517/Digital-IC-Test-Lab) · 判断 7000 μA 和 7.000001 mA 是否超过 7 mA | `icc.html` |
 
 ## 全部项目
 
